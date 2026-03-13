@@ -1,1 +1,1 @@
-# -
+bash <(curl -fsSL https://raw.githubusercontent.com/extratone/bmcpreset/master/install.sh)
